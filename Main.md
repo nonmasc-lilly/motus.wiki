@@ -1,4 +1,4 @@
-This are the macros, functions, and enums that make up motus
+These are the macros, functions, and enums that make up motus
 
 some style things:
 - all caps denote enums, enum values, or macros
